@@ -1,0 +1,8 @@
+# mengabaikan folder yang akan di upload ke git hub
+project kasir/
+
+#mengabaikan file yang akan di upload ke git hub
+test.log
+
+#mengabaikan file denagan extensi tertentu
+*.py
